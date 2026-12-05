@@ -1,7 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "��#\u0000 \u0000d\u0000o\u0000w\u0000n\u0000t\u0000o\u0000w\u0000n\u0000_\u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000d\u0000\r\u0000 \u0000#\u0000 \u0000h\u0000a\u0000n\u0000i\u0000y\u0000a\u0000_\u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000d\u0000\r\u0000 \u0000#\u0000 \u0000h\u0000a\u0000n\u0000i\u0000y\u0000a\u0000_\u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000d\u0000\r\u0000 \u0000",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -36,5 +36,22 @@
     "resend": "^6.16.0",
     "socket.io": "^4.8.3",
     "twilio": "^6.0.2"
-  }
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "multer-storage-cloudinary": {
+      "cloudinary": "$cloudinary"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tahachoudhary54/downtown_backend.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tahachoudhary54/downtown_backend/issues"
+  },
+  "homepage": "https://github.com/tahachoudhary54/downtown_backend#readme"
 }
